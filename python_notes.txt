@@ -1,0 +1,3 @@
+.gitignore tells Git which files to ignore and not track
+git add stages files and prepares them to be committed
+git commit saves a snapshot of staged files to Git history
